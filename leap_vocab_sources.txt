@@ -1,8 +1,9 @@
-LEAP単語帳　例文・言い換えの出典
+LEAP単語帳　例文・言い換え・関連語の出典
 
 既存の見出し語・和訳・番号付き用例は、このアプリに収録されていた教材に基づきます。
 補足例文には、本アプリ用に作成した英文と和訳、既存カードの関連用例、次の公開資料の文例を使用しています。
 類義語・英語による言い換え・語法メモは、本アプリの学習用に編集したものです。
+派生語の表示には、本アプリで編集した語と、Princeton WordNet 3.0 の語形間の関係（Derivationally related form）から選んだ収録語を使用しています。
 
 Tatoeba Project / ManyThings.org
 https://tatoeba.org/　https://www.manythings.org/anki/
